@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import NeuralCanvas from '../components/NeuralCanvas';
 import TypeWriter from '../components/TypeWriter';
 
-const STATS = [['38', 'Repos'], ['5+', 'Domains'], ['2026', 'Grad Year'], ['Open', 'for Intern']];
+const STATS = [['38', 'Repos'], ['5+', 'Domains'], ['2027', 'Grad Year'], ['Open', 'for Intern']];
 
 // Stagger container
 const container = { hidden: {}, show: { transition: { staggerChildren: 0.12 } } };

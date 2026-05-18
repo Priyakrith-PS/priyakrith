@@ -4,7 +4,7 @@ const INFO = [
   { icon: '🎓', label: 'Institution',   val: 'IIIT Raichur' },
   { icon: '📚', label: 'Degree',        val: 'B.Tech — AI & Data Science' },
   { icon: '📍', label: 'Location',      val: 'Kerala, India' },
-  { icon: '💼', label: 'Available from',val: 'May / June 2026' },
+  { icon: '💼', label: 'Available from',val: 'May / June 2027' },
   { icon: '🔗', label: 'GitHub',        val: 'Priyakrith-PS', link: 'https://github.com/Priyakrith-PS' },
 ];
 

@@ -19,7 +19,7 @@ export default function Contact() {
 
       <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2, duration: 0.6 }}
         style={{ color: '#64748b', fontSize: 16, lineHeight: 1.85, marginBottom: 40, fontFamily: 'var(--font-sans)' }}>
-        Available from <span style={{ color: '#a78bfa', fontWeight: 600 }}>May / June 2026</span>. Looking for AI/ML or Data Science roles where I can work on real industry problems and grow alongside experienced teams.
+        Available from <span style={{ color: '#a78bfa', fontWeight: 600 }}>May / June 2027</span>. Looking for AI/ML or Data Science roles where I can work on real industry problems and grow alongside experienced teams.
       </motion.p>
 
       <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.3, duration: 0.6 }}
@@ -43,7 +43,7 @@ export default function Contact() {
         style={{ borderTop: '1px solid rgba(139,92,246,0.08)', paddingTop: 28, width: '100%' }}>
         <div style={{ fontSize: 12, color: '#3b1f6b', fontFamily: 'var(--font-mono)' }}>
           <span style={{ color: '#3b1f6b' }}>// </span>
-          Built with React & Framer Motion · Priyakrith P S © 2026
+          Built with React & Framer Motion · Priyakrith P S © 2027
         </div>
       </motion.div>
     </section>
